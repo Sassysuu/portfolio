@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Hobbies | Susan Mosopefoluwa</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+   
+    body {
+      background: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=1920&q=80") center center / cover fixed no-repeat;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 40px;
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 30, 0.35);
+      z-index: -1;
+    }
+
+    h3, p, a, li {
+      color: #ffffff;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    }
+
+    a {
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      color: #ffd700;
+      transform: translateY(-2px);
+      text-shadow: 0 2px 12px rgba(255,255,0,0.6);
+    }
+
+    hr {
+      border: none;
+      border-top: 4px dotted rgba(255,255,255,0.45);
+      width: 8%;
+      margin: 40px auto;
+    }
+
+    
+    .hobbies-card {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 18px;
+      padding: 30px;
+      max-width: 600px;
+      margin: 50px auto;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .hobbies-card ul {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0 0 0;
+    }
+
+    .hobbies-card li {
+      margin: 15px 0;
+      font-size: 1.1rem;
+    }
+
+   
+    .hobbies-card li a {
+      display: inline-block;
+      padding: 8px 12px;
+      border-radius: 12px;
+      background: rgba(255,255,255,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .hobbies-card li a:hover {
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hobbies-card">
+    <h3>My Hobbies</h3>
+    <ul>
+      <li><a href="https://www.goodreads.com" target="_blank">Reading</a></li>
+      <li><a href="https://www.codecademy.com" target="_blank">Coding</a></li>
+      <li><a href="https://www.lonelyplanet.com" target="_blank">Traveling</a></li>
+      <li><a href="https://www.amazon.com" target="_blank">Shopping</a></li>
+    </ul>
+  </div>
+
+</body>
+</html>

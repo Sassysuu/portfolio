@@ -1,0 +1,117 @@
+/* ===================== GLOBAL STYLES ===================== */
+
+body {
+  /* Ambient background image */
+  background: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=1920&q=80")
+    center center / cover fixed no-repeat;
+
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 40px;
+  position: relative;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Dark overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 5, 30, 0.35);
+  z-index: -1;
+}
+
+/* ===================== TYPOGRAPHY ===================== */
+
+h1,
+h3,
+p,
+td,
+th,
+li,
+a,
+label {
+  color: #ffffff;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ===================== HEADER CARD ===================== */
+
+.header-card {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 18px;
+
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 900px;
+
+  display: flex;
+  align-items: center;
+  gap: 25px;
+
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.header-card img {
+  border-radius: 15px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  object-fit: cover;
+}
+
+/* ===================== FOOTER LINKS ===================== */
+
+.footer-links {
+  text-align: center;
+  margin: 50px auto 0;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 14px;
+
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+
+  display: block;
+  width: 80%;
+  max-width: 500px;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+}
+
+.footer-links a {
+  display: inline-block;
+  margin: 10px 15px;
+  padding: 12px 26px;
+
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.footer-links a:hover {
+  background: rgba(255, 255, 255, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* ===================== DIVIDERS ===================== */
+
+hr {
+  border: none;
+  border-top: 4px dotted rgba(255, 255, 255, 0.45);
+  width: 8%;
+  margin: 50px auto;
+}

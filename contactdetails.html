@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Details | Susan Mosopefoluwa</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+   
+    body {
+      background: url("https://images.unsplash.com/photo-1506318137071-a8e063b4bec0?w=1920&q=80") center center / cover fixed no-repeat;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 40px;
+      position: relative;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+ 
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      background: rgba(5, 5, 30, 0.35);
+      z-index: -1;
+    }
+
+    h1, h3, p, label, a {
+      color: #ffffff;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.45);
+    }
+
+    a {
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    hr {
+      border: none;
+      border-top: 4px dotted rgba(255,255,255,0.45);
+      width: 8%;
+      margin: 40px auto;
+    }
+
+   
+    .contact-card {
+      background: rgba(255, 255, 255, 0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 18px;
+      padding: 30px;
+      max-width: 700px;
+      margin: 30px auto;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    }
+
+    .contact-card p, .contact-card a {
+      margin: 10px 0;
+      font-size: 1.1rem;
+    }
+
+   
+    form {
+      margin-top: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    label {
+      font-weight: 500;
+      margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(255,255,255,0.4);
+      background: rgba(255,255,255,0.15);
+      color: #fff;
+      outline: none;
+      resize: none;
+      font-size: 1rem;
+      width: 100%;
+      backdrop-filter: blur(5px);
+      transition: all 0.3s ease;
+    }
+
+    input[type="text"]:focus,
+    input[type="email"]:focus,
+    textarea:focus {
+      border-color: rgba(255,255,255,0.7);
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    }
+
+    input[type="submit"] {
+      padding: 12px 25px;
+      border-radius: 30px;
+      border: 1px solid rgba(255,255,255,0.4);
+      background: rgba(255,255,255,0.25);
+      color: #fff;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 150px;
+      align-self: flex-start;
+    }
+
+    input[type="submit"]:hover {
+      background: rgba(255,255,255,0.45);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="contact-card">
+    <h1>Contact Me</h1>
+    <p>Email: <a href="mailto:susanmaryayodele@gmail.com">susanmaryayodele@gmail.com</a></p>
+    <p>Phone: 09064764484</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/susanmosopefoluwa" target="_blank">Susan Mosopefoluwa</a></p>
+
+    <hr>
+
+    <form action="mailto:susanmaryayodele@gmail.com" method="post" enctype="text/plain">
+      <label for="yourName">Your Name:</label>
+      <input type="text" name="yourName" id="yourName" placeholder="Enter your name">
+
+      <label for="yourEmail">Your Email:</label>
+      <input type="email" name="yourEmail" id="yourEmail" placeholder="Enter your email">
+
+      <label for="yourMessage">Your Message:</label>
+      <textarea name="yourMessage" id="yourMessage" rows="8" placeholder="Type your message here"></textarea>
+
+      <input type="submit" value="Submit">
+    </form>
+  </div>
+</body>
+</html>
